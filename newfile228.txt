@@ -1,3 +1,6 @@
 hello go drink
-third line
+third line 
+HEAD
 Master branch line
+Feature branch line
+feature
